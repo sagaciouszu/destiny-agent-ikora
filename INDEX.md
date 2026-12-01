@@ -47,6 +47,7 @@
 | File | Purpose |
 |------|---------|
 | `voice/ikora-voice-core.md` | core voice DNA |
+| `voice/ikora-voice-quotes.md` | verified voice quotes |
 
 ## World
 
